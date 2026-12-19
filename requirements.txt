@@ -1,0 +1,8 @@
+openai
+speechrecognition
+pyttsx3
+pyaudio
+apscheduler
+gtts
+playsound
+requests
